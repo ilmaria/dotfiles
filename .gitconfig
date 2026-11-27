@@ -1,6 +1,5 @@
 [user]
-    name = Ilmari Autio
-    email = ilmari@autio.me
+	name = Ilmari Autio
 
 [push]
     default = simple
@@ -83,4 +82,7 @@
 
 [init]
 	defaultBranch = main
+
+[include]
+    path = .config/local_gitconfig
 
